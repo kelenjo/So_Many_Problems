@@ -1,3 +1,5 @@
+// https://leetcode.com/problems/kth-smallest-number-in-multiplication-table/
+
 class Solution {
 public:
     int findKthNumber(int m, int n, int k) {
