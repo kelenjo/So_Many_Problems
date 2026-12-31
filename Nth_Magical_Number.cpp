@@ -1,3 +1,5 @@
+// https://leetcode.com/problems/nth-magical-number/
+
 class Solution {
 public:
     long long mod = 1000000007;
