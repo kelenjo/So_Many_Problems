@@ -1,3 +1,5 @@
+// https://leetcode.com/problems/ugly-number-iii/
+
 class Solution {
 public:
     int nthUglyNumber(int n, int a, int b, int c) {
