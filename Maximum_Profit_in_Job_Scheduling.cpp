@@ -1,3 +1,5 @@
+// https://leetcode.com/problems/maximum-profit-in-job-scheduling/description/
+
 class Solution {
 public:
     int jobScheduling(vector<int>& startTime, vector<int>& endTime, vector<int>& profit){
